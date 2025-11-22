@@ -1,0 +1,139 @@
+/* App.css - Zamonaviy Restoran Menyusi (2025 uslubi) */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+  color: #f0f0f0;
+  font-family: 'Montserrat', sans-serif;
+  min-height: 100vh;
+}
+
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Sarlavha */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+  text-align: center;
+  background: linear-gradient(to right, #d4af37, #ffd700, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 20px;
+  letter-spacing: 4px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  text-align: center;
+  color: #d4af37;
+  margin: 80px 0 50px;
+  position: relative;
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(to right, transparent, #d4af37, transparent);
+  margin: 20px auto;
+  border-radius: 2px;
+}
+
+/* Katta kartochkalar */
+.menu-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.menu-card {
+  background: rgba(40, 40, 40, 0.8);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+  transition: all 0.4s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.menu-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(212, 175, 55, 0.25);
+  border-color: rgba(212, 175, 55, 0.5);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 25px;
+}
+
+.card-content h3 {
+  font-size: 1.6rem;
+  color: #ffd700;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  color: #bbbbbb;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #d4af37;
+  text-align: right;
+}
+
+/* Oddiy ro‘yxatli bo‘limlar uchun */
+.simple-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.simple-list li {
+  background: rgba(50, 50, 50, 0.7);
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 1.3rem;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.simple-list li:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: #d4af37;
+  color: #ffd700;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 { font-size: 3.2rem; }
+  h2 { font-size: 2.3rem; margin: 60px 0 40px; }
+  .menu-section { grid-template-columns: 1fr; }
+}
